@@ -6,6 +6,6 @@ require:
   - rubocop-capybara
 
 AllCops:
-  TargetRubyVersion: 4.0.0
+  TargetRubyVersion: 4.1
   Exclude:
     - bin/bundle
