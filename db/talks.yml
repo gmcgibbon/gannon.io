@@ -17,6 +17,13 @@
   url: https://www.therubyonrailspodcast.com/293
   uploaded_at: 2019-10-29
 
+- id: rails_world_2024
+  title: "Lightning Talk: How to Keep Rails App Development Fast"
+  description: |
+    Tips and tricks on optimizing Rails application startup in development and test.
+  url: https://www.rubyevents.org/talks/lightning-talk-how-to-keep-rails-app-development-fast
+  uploaded_at: 2024-09-26
+
 - id: railsconf_2025
   title: Development Speed Optimizations in Rails 8
   description: |
@@ -25,3 +32,11 @@
     In this talk, you’ll learn about why the Rails boot process is so important, and the changes my team and I made to initializers, file watching, and route drawing.
   url: https://www.youtube.com/watch?v=I4PqCz3P4tk
   uploaded_at: 2025-07-24
+
+- id: rubyconf_2026
+  title: Overengineering Ruby with Native Extensions
+  description: |
+    Native extensions let Rubyists reach outside the Ruby VM into machine code.
+    In this talk, you’ll learn just enough C to write your first native extension, and all the different ways you can overcomplicate Ruby apps with interoperability.
+  url: https://www.youtube.com/watch?v=wed7zQTlCkQ
+  uploaded_at: 2026-07-14
