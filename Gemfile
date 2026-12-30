@@ -78,3 +78,4 @@ gem "actionpack-action_caching"
 
 gem "thruster"
 gem "kamal"
+gem "redis-client", ">= 0.28.0"
