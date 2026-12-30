@@ -1,42 +1,152 @@
 - id: railsconf_2021
+  venue: RailsConf
+  type: Conference
   title: Profiling to make your Rails app faster
   description: |
     As you grow your Rails app, is it starting to slow down?
     Let’s talk about how to identify slow code, speed it up, and verify positive change within your application.
     In this talk, you’ll learn about rack-mini-profiler, benchmark/ips, and performance optimization best practices.
   url: https://www.youtube.com/watch?v=AFpq1pDQagw
-  uploaded_at: 2021-05-18
+  given_at: 2021-05-01
+  recorded: true
 
 - id: 5by5_rails
+  venue: 5by5 Rails
+  type: Podcast
   title: Speed as a Feature
   description: |
     Gannon McGibbon is a Software Developer at Shopify.
     He primarily works on improving codebase health of Shopify's monolithic Rails app.
     Gannon regularly contributes to open source with commits on Rails, Ruby, and Rubocop.
     He joined Brittany to discuss his latest blog post, "How to Write Fast Ruby on Rails code".
-  url: https://www.therubyonrailspodcast.com/293
-  uploaded_at: 2019-10-29
+  url: https://www.therubyonrailsPodcast.com/293
+  given_at: 2019-10-01
+  recorded: true
 
 - id: rails_world_2024
+  venue: Rails World
+  type: Conference
   title: "Lightning Talk: How to Keep Rails App Development Fast"
   description: |
     Tips and tricks on optimizing Rails application startup in development and test.
   url: https://www.rubyevents.org/talks/lightning-talk-how-to-keep-rails-app-development-fast
-  uploaded_at: 2024-09-26
+  given_at: 2024-09-01
+  recorded: false
 
 - id: railsconf_2025
+  venue: RailsConf
+  type: Conference
   title: Development Speed Optimizations in Rails 8
   description: |
     The release of Rails 8 included several speed optimizations for development, especially for larger applications.
     Let’s talk about what they are, and why they matter.
     In this talk, you’ll learn about why the Rails boot process is so important, and the changes my team and I made to initializers, file watching, and route drawing.
   url: https://www.youtube.com/watch?v=I4PqCz3P4tk
-  uploaded_at: 2025-07-24
+  given_at: 2025-05-01
+  recorded: true
 
 - id: rubyconf_2026
+  venue: RubyConf
+  type: Conference
   title: Overengineering Ruby with Native Extensions
   description: |
     Native extensions let Rubyists reach outside the Ruby VM into machine code.
     In this talk, you’ll learn just enough C to write your first native extension, and all the different ways you can overcomplicate Ruby apps with interoperability.
   url: https://www.youtube.com/watch?v=wed7zQTlCkQ
-  uploaded_at: 2026-07-14
+  given_at: 2026-07-01
+  recorded: true
+
+- id: winnipegrb_2024_10
+  venue: Winnipeg.rb
+  type: Meetup
+  title: How to Keep Rails App Development Fast
+  description: |
+    Is your web application slow to boot? How long does it take to run a single test?
+    In this talk, you’ll learn how to keep Rails application development fast, profile an application, and catch speed regressions.
+  url: https://www.rubyevents.org/talks/how-to-keep-rails-app-development-fast
+  given_at: 2024-10-01
+  recorded: false
+
+- id: winnipegrb_2025_01
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Making a Game with DragonRuby
+  description: |
+    Most programmers know you can build games with Unity or Unreal, but did you know you can use Ruby too?
+    In this talk, you’ll learn about DragonRuby, a cross-platform Ruby runtime, and build a simple game from scratch.
+  url: https://www.rubyevents.org/talks/making-a-game-with-dragonruby
+  given_at: 2025-01-01
+  recorded: false
+
+- id: winnipegrb_2025_06
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Development Speed Optimizations in Rails 8
+  description: |
+    The release of Rails 8 included several speed optimizations for development, especially for larger applications.
+    Let’s talk about what they are, and why they matter.
+  url: https://www.rubyevents.org/talks/development-speed-optimizations-in-rails-8-winnipeg-rb-Meetup-june-2025
+  given_at: 2025-06-01
+  recorded: false
+
+- id: winnipegrb_2023_09
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Action Pack Under The Hood
+  description: |
+    Have you ever wondered how routing in Rails actually works?
+    This talk follows the journey from request to response within a Rails server, including Action Pack internals and performance tips for applications at scale.
+  url: https://www.Meetup.com/winnipegrb/events/294672122/
+  given_at: 2023-09-01
+  recorded: false
+
+- id: winnipegrb_2023_10
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Enforcing style guides with RuboCop
+  description: |
+    Is your codebase opinionated?
+    In this workshop, you’ll learn about the importance of a style guide and how to enforce project-specific rules with RuboCop.
+  url: https://www.Meetup.com/winnipegrb/events/296601492/
+  given_at: 2023-10-01
+  recorded: false
+
+- id: winnipegrb_2026_01
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Learning gRPC with Ruby
+  description: |
+    Have you ever used a Remote Procedure Call (RPC) to interact with distributed systems? Do you know the difference between HTTP1 and HTTP2? In this talk, I'll be discussing gRPC in Ruby, along with the individual pieces that make it work.
+  url: https://www.youtube.com/watch?v=0_NED5Nowkw
+  given_at: 2026-01-01
+  recorded: true
+
+- id: winnipegrb_2026_09
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Agentic Development with Ruby
+  description: |
+    LLMs have seriously levelled up this year, and many of us use them daily to write code. In this talk, you'll learn about agent harnesses, tools that make agents smarter, and how to leverage agents to write high quality Ruby code quickly.
+  url: https://www.youtube.com/watch?v=wsAwL7dW-aY
+  given_at: 2026-09-01
+  recorded: true
+
+- id: winnipegrb_2026_10
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Real Parallelism in Ruby with Ractors
+  description: |
+    Ractors, or Ruby Actors have been in development since before 2020, and support is just now starting to be rolled out to frameworks and libraries. Ractors allow true parallelism in a single Ruby process, which is a feature the language has been lacking since its release. In this talk, you'll learn about what Ractors are, how they're used, and some real world applications of them.
+  url: https://www.youtube.com/watch?v=xrUVIRX2Sq8
+  given_at: 2026-10-01
+  recorded: true
+
+- id: winnipegrb_2026_11
+  venue: Winnipeg.rb
+  type: Meetup
+  title: Lightning Talks
+  description: |
+    Lightning talks about Agentic Vulnerability Hunting.
+  url: https://www.youtube.com/watch?v=Vc6biudIsYs
+  given_at: 2026-11-01
+  recorded: true
