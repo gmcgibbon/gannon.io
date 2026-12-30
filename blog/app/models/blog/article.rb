@@ -23,8 +23,8 @@ module Blog
       Author.find(author_id)
     end
 
-    def render_in(context)
-      DocumentRenderer.render(content, extensions:, context:)
+    def render_in(context, **)
+      DocumentRenderer.render(content, extensions:, context:, **)
     end
   end
 end

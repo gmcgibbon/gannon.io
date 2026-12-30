@@ -3,7 +3,7 @@
 module Blog
   class DocumentRenderer
     class << self
-      def render(text, extensions:, context:)
+      def render(text, extensions:, context:, **)
         extensions.reduce(text) do |result, extension|
           send(:"render_#{extension}", result, context:)
         end
