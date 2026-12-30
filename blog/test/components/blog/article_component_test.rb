@@ -5,7 +5,7 @@ require "test_helper"
 module Blog
   class ArticleComponentTest < ViewComponent::TestCase
     test "renders article" do
-      article = Article.all.first
+      article = Article.first
 
       render_inline(ArticleComponent.new(article:))
 

@@ -12,7 +12,7 @@ module Blog
     end
 
     def show
-      @article = Article.find(params[:id])
+      @article = Article.find(params.expect(:id))
 
       redirect_to(@article.url, allow_other_host: true) if @article.external?
     end
