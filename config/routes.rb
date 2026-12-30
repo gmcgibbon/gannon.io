@@ -18,6 +18,10 @@ Rails.application.routes.draw do
     "https://github.com/gmcgibbon/#{repo}"
   end
 
+  direct(:winnipegrb) do
+    "https://winnipegrb.org/"
+  end
+
   direct(:shopify) do
     "https://www.shopify.ca/"
   end
