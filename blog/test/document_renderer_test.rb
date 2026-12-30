@@ -16,20 +16,28 @@ module Blog
 
         <p>Grocery list</p>
         <ul>
-
           <li><p>apples</p></li>
-
           <li><p>oranges</p></li>
-
           <li><p>bananas</p></li>
-
         </ul>
       HTML
     end
 
+    test ".render uses Action View helpers" do
+      document = DocumentRenderer.render(
+        "<%= content_tag(:strong, title) %>",
+        extensions: %w(erb),
+        context: list_context(title: "Grocery", items: []),
+      )
+
+      assert_equal("<strong>Grocery</strong>", document)
+    end
+
     test ".render renders md" do
       document = DocumentRenderer.render(
-        md_document, extensions: %w(md), context: nil,
+        md_document,
+        extensions: %w(md),
+        context: list_context(title: "Grocery", items: []),
       )
 
       assert_equal(<<~HTML, document)
@@ -43,6 +51,7 @@ module Blog
         <li>bananas</li>
         </ul>
       HTML
+      assert_predicate(document, :html_safe?)
     end
 
     test ".render renders mixed" do
@@ -58,9 +67,9 @@ module Blog
         <p>Grocery list</p>
 
         <ul>
-        <li><p>apples</p></li>
-        <li><p>oranges</p></li>
-        <li><p>bananas</p></li>
+        <li>apples</li>
+        <li>oranges</li>
+        <li>bananas</li>
         </ul>
       HTML
     end
@@ -68,7 +77,10 @@ module Blog
     private
 
     def list_context(title:, items:)
-      Struct.new(:title, :items).new(title, items)
+      ActionView::Base.with_empty_template_cache.empty.tap do |context|
+        context.define_singleton_method(:title) { title }
+        context.define_singleton_method(:items) { items }
+      end
     end
 
     def erb_document
@@ -101,8 +113,9 @@ module Blog
         # Heading
 
         <%= title %> list
+
         <% items.each do |item| %>
-          - <%= item %>
+        - <%= item %>
         <% end %>
       ERB
     end

@@ -10,6 +10,7 @@ module Blog
 end
 
 require "blog/version"
+require "blog/markdown_renderer"
 require "blog/engine"
 require "blog/yaml_document"
 require "blog/document_renderer"

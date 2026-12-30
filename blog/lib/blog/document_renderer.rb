@@ -12,21 +12,19 @@ module Blog
       private
 
       def render_erb(text, context:)
-        # HACK: What is the proper way to do this with a view context?
-        result = nil
-        context.instance_eval { result = ERB.new(text).result(binding) }
-        result
+        render_with_action_view(text, context:, type: :erb)
       end
 
-      def render_md(text, context:) # rubocop:disable Lint/UnusedMethodArgument
-        markdown_parser.render(text).html_safe # rubocop:disable Rails/OutputSafety
+      def render_md(text, context:)
+        render_with_action_view(text, context:, type: :md)
       end
 
-      def markdown_parser
-        @markdown_parser ||= Redcarpet::Markdown.new(
-          Redcarpet::Render::HTML, fenced_code_blocks: true, tables: true,
-        )
+      def render_with_action_view(text, context:, type:)
+        options = { inline: text, type: }
+
+        context.render(**options)
       end
     end
   end
 end
+

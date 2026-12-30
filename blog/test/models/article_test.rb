@@ -62,11 +62,13 @@ module Blog
     private
 
     def plain_context
-      Struct.new.new
+      ActionView::Base.with_empty_template_cache.empty
     end
 
     def time_context(day:)
-      Struct.new(:day).new(day)
+      plain_context.tap do |context|
+        context.define_singleton_method(:day) { day }
+      end
     end
   end
 end

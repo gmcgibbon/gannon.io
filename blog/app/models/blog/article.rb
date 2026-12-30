@@ -24,7 +24,9 @@ module Blog
     end
 
     def render_in(context, **)
-      DocumentRenderer.render(content, extensions:, context:, **)
+      document = DocumentRenderer.render(content, extensions:, context:, **)
+
+      context.render(html: document)
     end
   end
 end
