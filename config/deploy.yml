@@ -40,7 +40,7 @@ builder:
 env:
   clear:
     RAILS_SERVE_STATIC_FILES: 1
-    REDIS_URL: redis://localhost:6379
+    REDIS_URL: redis://blog-redis:6379
   secret:
     - RAILS_MASTER_KEY
 
@@ -78,7 +78,7 @@ accessories:
   redis:
     image: valkey/valkey:8
     host: 5.161.68.98
-    port: 6379
+    port: "127.0.0.1:6379:6379"
     directories:
       - data:/data
   # db:
