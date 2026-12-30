@@ -1,0 +1,8 @@
+.git
+.kamal
+config/master.key
+.env
+.env.*
+log/*
+tmp/*
+storage/*
